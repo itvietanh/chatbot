@@ -1,0 +1,17 @@
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\ChatbotAI.exe
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\ChatbotAI.deps.json
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\ChatbotAI.runtimeconfig.json
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\ChatbotAI.dll
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\ChatbotAI.pdb
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\bin\Debug\net8.0\Spectre.Console.dll
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.csproj.AssemblyReference.cache
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.AssemblyInfoInputs.cache
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.AssemblyInfo.cs
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.csproj.CoreCompileInputs.cache
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.csproj.Up2Date
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.dll
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\refint\ChatbotAI.dll
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.pdb
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ChatbotAI.genruntimeconfig.cache
+E:\UTT - CNGTVT\DA1\ChatbotAI\ChatbotAI\obj\Debug\net8.0\ref\ChatbotAI.dll
